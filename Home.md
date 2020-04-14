@@ -1,5 +1,7 @@
 Welcome to the HNP COVID wiki!
 
+[Alpha version for discussion only](https://arcg.is/1XKnrS)
+
 # [Input Data](https://github.com/worldbank/HNP/wiki/Input-Data)
 ### 1.  [Population & Demographics](https://github.com/worldbank/HNP/wiki/Population)
 ### 2.  [Health Stats](https://www.statcompiler.com/en/)
