@@ -3,7 +3,7 @@ Welcome to the HNP COVID wiki!
 # [Input Data](https://github.com/worldbank/HNP/wiki/Input-Data)
 ### 1.  [Population & Demographics](https://github.com/worldbank/HNP/wiki/Population)
 ### 2.  [Health Stats](https://www.statcompiler.com/en/)
-### 3.  []()
+### 3.  [Transmission factors](https://github.com/worldbank/HNP/wiki/Tranmission-Factors)
 
 # [Methods](https://github.com/worldbank/HNP/wiki/Outputs)
 ### 1. [Vulnerability Maps](https://github.com/worldbank/HNP/wiki/Vulnerability-Maps)
