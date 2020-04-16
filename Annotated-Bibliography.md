@@ -8,6 +8,8 @@ WorldPop (www.worldpop.org - School of Geography and Environmental Science, Univ
 
 Shengjie, et al 2020 _Assessing spread risk of Wuhan novel coronavirus within and beyond China, January-April 2020: a travel network-based modelling study_ Shengjie Lai, Isaac Bogoch, Nick Ruktanonchai, Alexander Watts, Xin Lu, Weizhong Yang, Hongjie Yu, Kamran Khan, Andrew J Tatem medRxiv 2020.02.04.20020479; doi: https://doi.org/10.1101/2020.02.04.20020479 
 
+Shengjie, et al 2019 _Measuring mobility, disease connectivity and individual risk: a review of using mobile phone data and mHealth for travel medicine_, Journal of Travel Medicine, Volume 26, Issue 3, 2019, taz019, https://doi.org/10.1093/jtm/taz019
+
 ## USAID STATcompiler: ICF, 2012. 
 USAID STATcompiler: ICF, 2012. The DHS Program STATcompiler. Funded by USAID. http://www.statcompiler.com. Accessed 14 April 2020 
 
