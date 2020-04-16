@@ -6,6 +6,8 @@ Center for International Earth Science Information Network - CIESIN - Columbia U
 ## Worldpop
 WorldPop (www.worldpop.org - School of Geography and Environmental Science, University of Southampton; Department of Geography and Geosciences, University of Louisville; Departement de Geographie, Universite de Namur) and Center for International Earth Science Information Network (CIESIN), Columbia University (2018). Global High Resolution Population Denominators Project - Funded by The Bill and Melinda Gates Foundation (OPP1134076). https://dx.doi.org/10.5258/SOTON/WP00646
 
+Shengjie, et al 2020 _Assessing spread risk of Wuhan novel coronavirus within and beyond China, January-April 2020: a travel network-based modelling study_ Shengjie Lai, Isaac Bogoch, Nick Ruktanonchai, Alexander Watts, Xin Lu, Weizhong Yang, Hongjie Yu, Kamran Khan, Andrew J Tatem medRxiv 2020.02.04.20020479; doi: https://doi.org/10.1101/2020.02.04.20020479 
+
 ## USAID STATcompiler: ICF, 2012. 
 USAID STATcompiler: ICF, 2012. The DHS Program STATcompiler. Funded by USAID. http://www.statcompiler.com. Accessed 14 April 2020 
 
