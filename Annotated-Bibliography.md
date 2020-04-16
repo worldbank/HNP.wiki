@@ -10,6 +10,9 @@ Shengjie, et al 2020 _Assessing spread risk of Wuhan novel coronavirus within an
 
 Shengjie, et al 2019 _Measuring mobility, disease connectivity and individual risk: a review of using mobile phone data and mHealth for travel medicine_, Journal of Travel Medicine, Volume 26, Issue 3, 2019, taz019, https://doi.org/10.1093/jtm/taz019
 
+### BEARMod WorldPop Epidemiological Scripts
+https://github.com/wpgp/BEARmod
+
 ## USAID STATcompiler: ICF, 2012. 
 USAID STATcompiler: ICF, 2012. The DHS Program STATcompiler. Funded by USAID. http://www.statcompiler.com. Accessed 14 April 2020 
 
