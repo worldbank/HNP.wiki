@@ -3,6 +3,9 @@ Center for International Earth Science Information Network - CIESIN - Columbia U
 
 1. This grid based estimate of population distribution was use in setting the bounded estimates of local population. It is based on a combination of census and geospatial covariates. 
 
+## Worldpop
+WorldPop (www.worldpop.org - School of Geography and Environmental Science, University of Southampton; Department of Geography and Geosciences, University of Louisville; Departement de Geographie, Universite de Namur) and Center for International Earth Science Information Network (CIESIN), Columbia University (2018). Global High Resolution Population Denominators Project - Funded by The Bill and Melinda Gates Foundation (OPP1134076). https://dx.doi.org/10.5258/SOTON/WP00646
+
 ## USAID STATcompiler: ICF, 2012. 
 USAID STATcompiler: ICF, 2012. The DHS Program STATcompiler. Funded by USAID. http://www.statcompiler.com. Accessed 14 April 2020 
 
