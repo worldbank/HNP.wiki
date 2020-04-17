@@ -19,5 +19,8 @@ USAID STATcompiler: ICF, 2012. The DHS Program STATcompiler. Funded by USAID. ht
 ## Institute for Health Metrics and Evaluation
 http://ghdx.healthdata.org/
 
+## Africa Center for Strategic Studies
+https://africacenter.org/spotlight/mapping-risk-factors-spread-covid-19-africa/
+
 ## Harvard Hospital Data for Africa
 Ouma, P; Okiro, EA; Snow, RW, 2017, "Sub-Saharan Public Hospitals Geo-coded database", https://doi.org/10.7910/DVN/JTL9VY, Harvard Dataverse, V1, UNF:6:J6CCateatEPQfq41ZGzc5A== [fileUNF] 
