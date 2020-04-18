@@ -24,3 +24,6 @@ https://africacenter.org/spotlight/mapping-risk-factors-spread-covid-19-africa/
 
 ## Harvard Hospital Data for Africa
 Ouma, P; Okiro, EA; Snow, RW, 2017, "Sub-Saharan Public Hospitals Geo-coded database", https://doi.org/10.7910/DVN/JTL9VY, Harvard Dataverse, V1, UNF:6:J6CCateatEPQfq41ZGzc5A== [fileUNF] 
+
+## Cooper/Smith
+Cooper/Smith 2020 "How to use your data to fight COVID-19: A roadmap for countries in Sub-Saharan Africa" https://medium.com/@CooperSmithOrg/how-to-use-your-data-to-fight-covid-19-a-roadmap-for-countries-in-sub-saharan-africa-8e8b3967ce15
