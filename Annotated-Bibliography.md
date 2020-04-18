@@ -27,3 +27,6 @@ Ouma, P; Okiro, EA; Snow, RW, 2017, "Sub-Saharan Public Hospitals Geo-coded data
 
 ## Cooper/Smith
 Cooper/Smith 2020 "How to use your data to fight COVID-19: A roadmap for countries in Sub-Saharan Africa" https://medium.com/@CooperSmithOrg/how-to-use-your-data-to-fight-covid-19-a-roadmap-for-countries-in-sub-saharan-africa-8e8b3967ce15
+
+## Surgo Foundation
+Surgo 2020 "Communities Most Vulnerable to COVID-19 are Slower to Adopt Social Distancing" https://medium.com/@surgofoundation/communities-most-vulnerable-to-covid-19-are-slower-to-adopt-social-distancing-e2c77ac35421
