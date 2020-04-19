@@ -18,6 +18,8 @@ USAID STATcompiler: ICF, 2012. The DHS Program STATcompiler. Funded by USAID. ht
 
 ## Institute for Health Metrics and Evaluation
 http://ghdx.healthdata.org/
+http://www.healthdata.org/research-article/epidemiological-data-covid-19-outbreak-real-time-case-information
+http://www.healthdata.org/research-article/forecasting-covid-19-impact-hospital-bed-days-icu-days-ventilator-days-and-deaths
 
 ## Africa Center for Strategic Studies
 https://africacenter.org/spotlight/mapping-risk-factors-spread-covid-19-africa/
