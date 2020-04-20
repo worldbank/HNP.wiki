@@ -38,3 +38,6 @@ Cooper/Smith 2020 "How to use your data to fight COVID-19: A roadmap for countri
 
 ## Surgo Foundation
 Surgo 2020 "Communities Most Vulnerable to COVID-19 are Slower to Adopt Social Distancing" https://medium.com/@surgofoundation/communities-most-vulnerable-to-covid-19-are-slower-to-adopt-social-distancing-e2c77ac35421
+
+## Data Partnership
+https://github.com/datapartnership/covid19/blob/master/Mobility%20metrics-India.ipynb
