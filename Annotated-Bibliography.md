@@ -41,3 +41,7 @@ Surgo 2020 "Communities Most Vulnerable to COVID-19 are Slower to Adopt Social D
 
 ## Data Partnership
 https://github.com/datapartnership/covid19/blob/master/Mobility%20metrics-India.ipynb
+
+## Urban Definition
+UN Statistical Commission 2020 "A recommendation on the method to delineate cities, urban and rural areas
+for international statistical comparisons" Prepared by the European Commission – Eurostat and DG for Regional and Urban Policy –ILO, FAO, OECD, UN-Habitat, and the World Bank https://unstats.un.org/unsd/statcom/51st-session/documents/BG-Item3j-Recommendation-E.pdf
