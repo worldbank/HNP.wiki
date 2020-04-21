@@ -45,3 +45,12 @@ https://github.com/datapartnership/covid19/blob/master/Mobility%20metrics-India.
 ## Urban Definition
 UN Statistical Commission 2020 "A recommendation on the method to delineate cities, urban and rural areas
 for international statistical comparisons" Prepared by the European Commission – Eurostat and DG for Regional and Urban Policy –ILO, FAO, OECD, UN-Habitat, and the World Bank https://unstats.un.org/unsd/statcom/51st-session/documents/BG-Item3j-Recommendation-E.pdf
+
+## ESRI 
+CHIME Model from UPenn as implimented by Mike Schoelen of ESRI
+https://geowb.maps.arcgis.com/home/item.html?id=37ad6eb0d1034cd58844314a9b305de2
+https://www.arcgis.com/home/item.html?id=197fe328a799415cbfa19b00d4980789
+https://www.arcgis.com/apps/CapacityAnalysis/index.html
+
+
+
