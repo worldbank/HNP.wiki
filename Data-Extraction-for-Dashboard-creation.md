@@ -4,8 +4,8 @@ I collaboration with our colleagues, we are going to extract data for the public
 * Admin1
 * Admin2
 * Urban areas
-** Urban areas
-** High density urban areas
+  * Urban areas
+  * High density urban areas
 * Urban fishnets (created inside the high density urban fishnets)
 
 For all of these scales, we will attempt to attribute the following values - each country will use best available data, and will document its source; however, not all data will be available for all countries
