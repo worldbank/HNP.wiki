@@ -16,3 +16,5 @@ For all of these scales, we will attempt to attribute the following values - eac
 * Mobility data: Aivin has calculated mobility statistics at the fishnet level, then Keith applied temporal statistics to generated singular metrics.
 * Hotspots - this will focus on the builidng height and population density metrics developed within the World Bank
 
+github.com/worldbank/HNP/blob/master/tables/RiskSchema.json
+
