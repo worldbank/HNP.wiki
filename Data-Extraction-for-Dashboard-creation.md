@@ -19,10 +19,10 @@ For all of these scales, we will attempt to attribute the following values - eac
 The statistics in the stats currently come in two forms, BASE and DHS. 
 
 ## Base stats
-R10_SUM – total population (from WorldPop)
-P1_SUM – urban population
-P2_SUM – vulnerable population (based on hospitalization and demographics)
-LC_## - pixel counts of landcover class. The numbers come from Globcover 2015, and the numbers are described in the [Globcover legend](http://due.esrin.esa.int/files/GLOBCOVER2009_Validation_Report_2.2.pdf), p.19
+* R10_SUM – total population (from WorldPop)
+* P1_SUM – urban population
+* P2_SUM – vulnerable population (based on hospitalization and demographics)
+* LC_## - pixel counts of landcover class. The numbers come from Globcover 2015, and the numbers are described in the [Globcover legend](http://due.esrin.esa.int/files/GLOBCOVER2009_Validation_Report_2.2.pdf), p.19
 
 ## DHS
 Columns have clear column names. Numbers are derived by multiplying the DHS numbers through the WorldPop data and then summarized by region through zonal stats
