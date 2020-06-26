@@ -1,6 +1,6 @@
 I collaboration with our colleagues, we are going to extract data for the public facing dashboards on a country basis. The data are produced in three sets, geometry files, stats files, and tiff files:
 
-## Geometry Package
+## GEOMETRY Package
 * adm0.geojson – primary key is WB_ADM0_CO.
 * adm1.geojson – primary key is WB_ADM0_C1.
 * adm2.geojson – primary key is WB_ADM0_C2.
@@ -18,14 +18,19 @@ For all of these scales, we will attempt to attribute the following values - eac
 ## STATS Package
 The statistics in the stats currently come in two forms, BASE and DHS. 
 
-# Base stats
+### Base stats
 * R10_SUM – total population (from WorldPop)
 * P1_SUM – urban population
 * P2_SUM – vulnerable population (based on hospitalization and demographics)
 * LC_## - pixel counts of landcover class. The numbers come from Globcover 2015, and the numbers are described in the [Globcover legend](http://due.esrin.esa.int/files/GLOBCOVER2009_Validation_Report_2.2.pdf), p.19
 
-# DHS
+### DHS
 Columns have clear column names. Numbers are derived by multiplying the DHS numbers through the WorldPop data and then summarized by region through zonal stats
 
 github.com/worldbank/HNP/blob/master/tables/RiskSchema.json
 
+## TIFF Package
+* LC.tif - Globcover 2015: [Globcover legend](http://due.esrin.esa.int/files/GLOBCOVER2009_Validation_Report_2.2.pdf), p.19
+* WP_2020_1km.tif - WorldPop modelled population at 1km resolution for 2020.
+* WP_2020_1km_urban_pop.tif - WorldPop above clipped to the urban extents generated according to population density and total population thresholds. 
+* WP2020_vulnerability_map.tif - Vulnerable population achieved through WorldPop demographic information and CoVID hospitalization rates 
