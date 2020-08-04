@@ -9,7 +9,7 @@ Welcome to the HNP COVID wiki!
 
 # [Methods](https://github.com/worldbank/HNP/wiki/Outputs)
 ### 1. [Vulnerability Maps](https://github.com/worldbank/HNP/wiki/Vulnerability-Maps)
-### 2. [Transmission Maps](https://github.com/worldbank/HNP/wiki/Transmission-Maps)
+### 2. [Transmission Maps](https://github.com/worldbank/HNP/wiki/Transmission-Maps) -[SSA vulnerability and transmission from WorldPop](https://github.com/labmetcalf/SSA-SARS-CoV-2)
 ### 3. [Response Efforts](https://github.com/worldbank/HNP/wiki/Response-Efforts)
 
 # [Outputs](https://github.com/worldbank/HNP/wiki/Outputs)
