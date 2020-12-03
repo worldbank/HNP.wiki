@@ -17,7 +17,7 @@ World Bank projects are increasingly using geospatial analysis to identify targe
 
 ### Output Examples
 
-![](RackMultipart20201203-4-1n7zdpi_html_1ec487d89f6a0562.gif)
+![Map of travel time to nearest airport](maps/BGD_Travel_Time_Airports.png)
 
 The following summary present two alternatives to summarize the demand for a vaccine and the difficulty of distribution. Each column represents the number of vulnerable people that can be accessed from an airport within a given hourly time threshold. The information is currently organized by airport and serviced districts (Figure 2), or district and nearest airport (Figure 3). A next step will be to integrate the estimated air travel time between international and domestic airports.
 
