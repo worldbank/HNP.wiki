@@ -24,11 +24,11 @@ The following summary present two alternatives to summarize the demand for a vac
 
 ### Summary Output Table
 
-| **Admin 2** | **Closest airport (mode)** | **Airport type** | **Pop < 1hr** | **1-2 hr** | **2-3 hr** | **3-4 hr** | **4-5 hr** | **5-6 hr** | **6-7 hr** | **7-8 hr** | **>8 hr** | **COVID Cases** |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| Dhaka | Tejgaon Airport | domestic | 248,208 | 8,099 | 32 | 0 | 0 | 0 | 0 | 0 | 0 | 109,183 |
-| Chittagong | Shah Amanat International Airport | international | 120,056 | 25,337 | 2,062 | 18 | 0 | 0 | 0 | 0 | 0 | 19,708 |
-| Bogra | Bogura Airport | military | 64,517 | 12,651 | 1,366 | 38 | 0 | 0 | 0 | 0 | 0 | 7,798 |
-| Comilla | Comilla Airport | STOLport | 97,742 | 20,593 | 40 | 0 | 0 | 0 | 0 | 0 | 0 | 7,670 |
-| Faridpur | Barisal Airport | domestic | 4,121 | 38,496 | 235 | 0 | 0 | 0 | 0 | 0 | 0 | 7,268 |
-| Sylhet | MAG Osmani International Airport | international | 50,971 | 24,197 | 3,928 | 191 | 15 | 0 | 0 | 0 | 0 | 7,126 |
+| **Admin 2** | **Closest airport (mode)** | **Airport type** | **Pop < 1hr** | **1-2 hr** | **2-3 hr** | **3-4 hr** | **4-5 hr** | **5-6 hr** | **6-7 hr** | **7-8 hr** | **>8 hr** | **COVID Cases** | **Rate received all 8 basic vaccinations within Admin 1** |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Dhaka | Tejgaon Airport | domestic | 248,208 | 8,099 | 32 | 0 | 0 | 0 | 0 | 0 | 0 | 109,183 | 87.4 |
+| Chittagong | Shah Amanat International Airport | international | 120,056 | 25,337 | 2,062 | 18 | 0 | 0 | 0 | 0 | 0 | 19,708 | 83.3 |
+| Bogra | Bogura Airport | military | 64,517 | 12,651 | 1,366 | 38 | 0 | 0 | 0 | 0 | 0 | 7,798 | 83.6 |
+| Comilla | Comilla Airport | STOLport | 97,742 | 20,593 | 40 | 0 | 0 | 0 | 0 | 0 | 0 | 7,670 | 83.3 |
+| Faridpur | Barisal Airport | domestic | 4,121 | 38,496 | 235 | 0 | 0 | 0 | 0 | 0 | 0 | 7,268 | 87.4 |
+| Sylhet | MAG Osmani International Airport | international | 50,971 | 24,197 | 3,928 | 191 | 15 | 0 | 0 | 0 | 0 | 7,126 | 61.1 |
