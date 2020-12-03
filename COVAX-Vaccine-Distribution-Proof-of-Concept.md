@@ -32,3 +32,6 @@ The following summary present two alternatives to summarize the demand for a vac
 | Comilla | Comilla Airport | STOLport | 97,742 | 20,593 | 40 | 0 | 0 | 0 | 0 | 0 | 0 | 7,670 | 83.3 |
 | Faridpur | Barisal Airport | domestic | 4,121 | 38,496 | 235 | 0 | 0 | 0 | 0 | 0 | 0 | 7,268 | 87.4 |
 | Sylhet | MAG Osmani International Airport | international | 50,971 | 24,197 | 3,928 | 191 | 15 | 0 | 0 | 0 | 0 | 7,126 | 61.1 |
+
+### Map of Vaccination Rates
+<img src="https://github.com/worldbank/HNP/blob/master/maps/bangladesh_vaccination_rate.PNG" width="800">
